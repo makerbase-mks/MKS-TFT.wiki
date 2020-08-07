@@ -5,5 +5,9 @@
   - [MKS TFT70](Hardware_TFT70)
 - [Firmware and Configuring](Firmware_Configuring)
 - [Work with MKS TFT WIFI](MKS_TFT_WIFI)
+- 3D Print Function description
+  - [MKS TFT24](3D_Function_TFT24)
+  - [MKS TFT35](3D_Function_TFT35)
+  - [MKS TFT70](3D_Function_TFT70)
 - [Video Tutorials](Video_Tutorials)
 - FAQ
