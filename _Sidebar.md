@@ -6,6 +6,4 @@
 - [Firmware and Configuring](Firmware_Configuring)
 - [Work with MKS TFT WIFI](MKS_TFT_WIFI)
 - [Video Tutorials](Video_Tutorials)
-- Extended use
-  - [MKS TFT WIFI](MKS_TFT_WIFI)
 - FAQ
