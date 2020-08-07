@@ -4,11 +4,7 @@
   - [MKS TFT35](Hardware_TFT35)
   - [MKS TFT70](Hardware_TFT70)
 - [Firmware and Configuring](Firmware_Configuring)
-- Configuring the hardware
-  - [MKS TMC2225/2208](Drivers_MKS_TMC2225_2208)
-  - [MKS TMC2209 V2.0](Drivers_MKS_TMC2209)
-  - [MKS TFT35/70](Display_MKS_TFT35/70)
-  - [LCD12864/2004](LCD12864_2004)
+- Work with the module
   - [3D Touch](3D_TOUCH)
   - [MKS PWC](MKS_PWC)
   - [MKS UPS](MKS_UPS)
