@@ -4,10 +4,7 @@
   - [MKS TFT35](Hardware_TFT35)
   - [MKS TFT70](Hardware_TFT70)
 - [Firmware and Configuring](Firmware_Configuring)
-- Work with the module
-  - [MKS TFT WIFI](MKS_TFT_WIFI)
-  - [MKS PWC](MKS_PWC)
-  - [MKS FES](MKS_FES)
+- [Work with MKS TFT WIFI](MKS_TFT_WIFI)
 - [Video Tutorials](Video_Tutorials)
 - Extended use
   - [MKS TFT WIFI](MKS_TFT_WIFI)
