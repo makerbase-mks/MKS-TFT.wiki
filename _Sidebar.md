@@ -5,9 +5,8 @@
   - [MKS TFT70](Hardware_TFT70)
 - [Firmware and Configuring](Firmware_Configuring)
 - Work with the module
-  - [3D Touch](3D_TOUCH)
+  - [MKS TFT WIFI](MKS_TFT_WIFI)
   - [MKS PWC](MKS_PWC)
-  - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
 - [Video Tutorials](Video_Tutorials)
 - Extended use
