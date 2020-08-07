@@ -9,5 +9,11 @@
   - [MKS TFT24](3D_Function_TFT24)
   - [MKS TFT35](3D_Function_TFT35)
   - [MKS TFT70](3D_Function_TFT70)
+- Laser Function description
+  - [MKS TFT24](3D_Function_TFT24)
+  - [MKS TFT35](3D_Function_TFT35)
+- CNC Function description
+  - [MKS TFT24](3D_Function_TFT24)
+  - [MKS TFT35](3D_Function_TFT35)
 - [Video Tutorials](Video_Tutorials)
 - FAQ
