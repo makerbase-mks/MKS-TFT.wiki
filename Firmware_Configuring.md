@@ -1,7 +1,7 @@
 # Download Firmware
 There are two ways to get the newest firmware of MKS TFT.
 
-- You can download from here [makerbase-mks/MKS-TFT](https://github.com/makerbase-mks/MKS-TFT)
+- You can download from here [makerbase Github](https://github.com/makerbase-mks/MKS-TFT)
   - 3DPrinter firmware for [MKS TFT24](https://github.com/makerbase-mks/MKS-TFT/tree/master/MKS-TFT2.4)
   - 3DPrinter firmware for [MKS TFT35](https://github.com/makerbase-mks/MKS-TFT/tree/master/MKS-TFT3.5)
   - 3DPrinter firmware for [MKS TFT70](https://github.com/makerbase-mks/MKS-TFT/tree/master/MKS-TFT7.0)
