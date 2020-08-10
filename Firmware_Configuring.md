@@ -24,12 +24,20 @@ There are two ways to get the newest firmware of MKS TFT.
   - **mks_font** folder:
   - **mks_pic** folder:
   - **mks_config.txt**:
-  - bin file,:
+  - **MksWifi.bin**:
+  - TFT bin file,:
     - MKS TFT24: **mkstft24.bin**
     - MKS TFT35: **mkstft24.bin**
     - MKS TFT70: **mkstft24.bin**
     - MKS TFT28 MKS TFT32: **mkstft24.bin**
 
-- After compile marlin firmware,copy "**firmware.bin**" file to root directory of TF card [from: Marlin -> .pio - > build -> LPC1769]
+- Update process:
+  - Update only can be used by SD card
+  - Copy all the update files to root directory of SD card
+    - TFT bin file and **mks_config.txt** is necessary
+    - IF use MKS TFT WIFI module, need **MksWifi.bin**
+  - Insert SD card into SD card slot.
+  - Reset or repower on update firmware
 
-- Reset or repower on update firmware
+- After update:
+  - After update 
