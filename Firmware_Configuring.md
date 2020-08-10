@@ -9,10 +9,12 @@ There are two ways to get the newest firmware of MKS TFT.
   - Laser firmware for  [MKS TFT24 and MKS TFT35](https://github.com/makerbase-mks/MKS-TFT/tree/master/MKS-TFT-laser),MKS TFT70 doesn't support it
   - CNC firmware for  [MKS TFT24 and MKS TFT35](https://github.com/makerbase-mks/MKS-TFT/tree/master/MKS_TFT_CNC),MKS TFT70 doesn't support it
 
-- You can directly configure and download from here [MKS TOOL](https://baizhongyun.cn/home/mkstoolview)
+- You can directly configure and download from [MKS TOOL](https://baizhongyun.cn/home/mkstoolview)
+  - We suggest this way because you can configure firmware by browser at the same time,convenient and visual.
+  - This way don't support Laser and CNC now.
+  
 
-
-# Configure and compile
+# Configuring
 - IF you download official marlin,you need change parameters suitable for MKS SGEN_L V2.0 board:
     - platformio.ini："default_envs = **LPC1769**"
     - configuration.h:"#define MOTHERBOARD **BOARD_MKS_SGEN_L_V2**"
