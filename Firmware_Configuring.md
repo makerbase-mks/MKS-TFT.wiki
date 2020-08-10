@@ -2,6 +2,9 @@
 There are two ways to get the newest firmware of MKS TFT.
 
 - You can download from here [makerbase-mks/MKS-TFT](https://github.com/makerbase-mks/MKS-TFT)
+  - 3DPrinter firmware for [MKS TFT24](https://github.com/makerbase-mks/MKS-TFT/tree/master/MKS-TFT2.4)
+  - 3DPrinter firmware for [MKS TFT24](https://github.com/makerbase-mks/MKS-TFT/tree/master/MKS-TFT2.4)
+
 
 - In the future you can use MKS TOOL to download marlin from here [MKS TOOL](https://baizhongyun.cn/home/mkstoolview),
 You can directly configure the firmware with the desired parameters from your browser and download it later.
