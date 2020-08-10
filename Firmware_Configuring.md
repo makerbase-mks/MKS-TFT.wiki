@@ -16,7 +16,7 @@ There are two ways to get the newest firmware of MKS TFT.
 - IF you download from  [MKS TOOL](https://baizhongyun.cn/home/mkstoolview),you have configure with MKS TOOL and no need to modify the configuration
 
 - IF you download from [makerbase Github](https://github.com/makerbase-mks/MKS-TFT).
-
+  - Change the parameters by editing the file  **mks_config.txt**
 
 
 # Update
