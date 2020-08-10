@@ -19,9 +19,17 @@ There are two ways to get the newest firmware of MKS TFT.
   - Change the parameters by editing the file  **mks_config.txt**
   - If you don't know how to configure it,we suggest you use  [MKS TOOL](https://baizhongyun.cn/home/mkstoolview) again
 
-
-
 # Update
+- Update firmware need files:
+  - **mks_font** folder:
+  - **mks_pic** folder:
+  - **mks_config.txt**:
+  - bin file,:
+    - MKS TFT24: **mkstft24.bin**
+    - MKS TFT35: **mkstft24.bin**
+    - MKS TFT70: **mkstft24.bin**
+    - MKS TFT28 MKS TFT32: **mkstft24.bin**
+
 - After compile marlin firmware,copy "**firmware.bin**" file to root directory of TF card [from: Marlin -> .pio - > build -> LPC1769]
 
 - Reset or repower on update firmware
