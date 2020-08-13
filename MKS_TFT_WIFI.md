@@ -4,7 +4,7 @@
 # Video Tutorials
 - MKS TFT WIFT [Use tutorial](https://www.youtube.com/watch?v=D9mtISAw9FQ)
 
-# Connect
+# Wiring
 - Plug the MKS TFT WIFI module into the MKS TFT24/35/70's WIFI interface
 
 # Update Firmware
@@ -15,5 +15,18 @@
 - Reboot, firmware will updated automatically
 - If update success，the file's name will be changed to "MKSWIFI.CUR"
 
-# Configuring
-- IF you download from  [MKS TOOL](https://baizhongyun.cn/home/mkstoolview),you have configure with MKS TOOL and no need to modify the configuration
+# Connect WIFI
+- If there have WiFi in your area
+
+- If there have Not WiFi in your area
+
+# How to use MKS WIFI Plugin in Cura
+
+# How to use MKS Cloud APP
+
+# How to use Repetier remote control 3D printer
+
+
+
+
+
