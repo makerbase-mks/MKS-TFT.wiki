@@ -20,11 +20,12 @@
 
 - If there have Not WiFi in your area
 
-# How to use MKS WIFI Plugin in Cura
+# Remote control By WIFI
+## How to use MKS WIFI Plugin in Cura
 
-# How to use MKS Cloud APP
+## How to use MKS Cloud APP
 
-# How to use Repetier remote control 3D printer
+## How to use Repetier
 
 
 
