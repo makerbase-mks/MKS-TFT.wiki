@@ -21,11 +21,11 @@
 - If there have Not WiFi in your area
 
 # Remote control By WIFI
-## How to use MKS WIFI Plugin in Cura
+## Use MKS WIFI Plugin in Cura
 
-## How to use MKS Cloud APP
+## Use MKS Cloud APP
 
-## How to use Repetier
+## Use Repetier
 
 
 
