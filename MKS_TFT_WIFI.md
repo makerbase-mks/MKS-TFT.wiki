@@ -1,3 +1,9 @@
+# How to buy
+- MKS TFT WIFI on Aliexpress  [MKS TFT WIFI](https://www.aliexpress.com/item/32816510985.html)
+
+# Video Tutorials
+- MKS TFT WIFT [Use tutorial](https://www.youtube.com/watch?v=D9mtISAw9FQ)
+
 # Connect
 - Plug the MKS TFT WIFI module into the MKS TFT24/35/70's WIFI interface
 
