@@ -9,5 +9,5 @@
 - [3D Print Main Function](3D_Function)
 - [Laser Function description](Laser_Function)
 - [CNC Main Function](CNC_Function)
-- [Video Tutorials](Video_Tutorials)
-- FAQ
+- [Tutorials Video](Video_Tutorials)
+- [FAQ Video](Video_FAQ)
