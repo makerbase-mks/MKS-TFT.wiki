@@ -5,8 +5,8 @@
   - [MKS TFT70](Hardware_TFT70)
 - 3D Print Function
   - [Firmware and Configuring](Firmware_Configuring)
-  - [Function Introduction](Function_Introduction)
-  - [Work with MKS Motherboard](MKS_Motherboared)
+  - [Main Function](Function_Introduction)
+  - [Work with Mainboard](MKS_Motherboard)
   - [Work with MKS TFT WIFI](MKS_TFT_WIFI)
   - [Work with MKS PWC](MKS_PWC)
   - [Work with MKS UPS](MKS_UPS)
