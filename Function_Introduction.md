@@ -15,6 +15,7 @@
 
 - Filament outage detect
 
+- Add custom button
 
 # Settings
 
