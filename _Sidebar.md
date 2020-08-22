@@ -3,11 +3,15 @@
   - [MKS TFT24](Hardware_TFT24)
   - [MKS TFT35](Hardware_TFT35)
   - [MKS TFT70](Hardware_TFT70)
-- [Firmware and Configuring](Firmware_Configuring)
-- [Work with MKS Motherboard](MKS_Motherboared)
-- [Work with MKS TFT WIFI](MKS_TFT_WIFI)
-- [3D Print Main Function](3D_Function)
-- [Laser Function description](Laser_Function)
-- [CNC Main Function](CNC_Function)
+- 3D Print Function
+  - [Firmware and Configuring](Firmware_Configuring)
+  - [Function Introduction](Function_Introduction)
+  - [Work with MKS Motherboard](MKS_Motherboared)
+  - [Work with MKS TFT WIFI](MKS_TFT_WIFI)
+  - [Work with MKS PWC](MKS_PWC)
+  - [Work with MKS UPS](MKS_UPS)
+  - [Work with MKS FES](MKS_FES)
+- Laser Main Function
+- CNC Main Function
 - [Tutorials Video](Video_Tutorials)
 - [FAQ Video](Video_FAQ)
