@@ -1,5 +1,6 @@
 # Welcome to the MKS-TFT wiki!
 ## Brief introduction
+MKS TFT include TFT24/TFT35/TFT70, connect to motherboard by AUX-1 interface, the config is easy by config file of TFT24/70, the latest version firmware of MKS TFT35 can be settings more parameters by screen online...
 
 # Contents
 - Size and Wiring
