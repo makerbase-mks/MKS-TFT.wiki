@@ -2,7 +2,7 @@
 ## Brief introduction
 
 # Contents
-- Hardware Size and Wiring
+- Size and Wiring
   - [MKS TFT24](Hardware_TFT24)
   - [MKS TFT35](Hardware_TFT35)
   - [MKS TFT70](Hardware_TFT70)
